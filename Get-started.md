@@ -6,6 +6,7 @@ This CLI also created our project, which will be covered in the following topic.
 * Get Microsoft .NET Runtime version 5.x (or higher) from https://dotnet.microsoft.com/en-us/download/dotnet/
 * Get the LTS version of Node.js here https://nodejs.org/en/
 * Download the latest Release at https://github.com/marcos8154/Objective-UI/releases
+* It will also be interesting to install the "Live Server" extension in your VSCode, by Ritwick Dey https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer
 * Unzip and move the 'Objective-UI' folder to an easily accessible location
 * Create an "Environment Variable" in your Windows/Linux that points to the path of the 'Objective-UI' folder
 * Go to the 'Objective-UI' folder and open the 'Objective-UI.dll.config' file in an editor
