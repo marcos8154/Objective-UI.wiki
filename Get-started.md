@@ -1,7 +1,7 @@
 Objective-UI uses a small CLI (called **Objective-UI.exe**) used to automate some pre and post build processes, such as cleaning and reducing the generated .js files. <br/>
 This CLI also created our project, which will be covered in the following topic.
 
-#### Let's install the dependencies and then the base-library:
+**Let's install the dependencies and then the base-library:**
 
 * Get Microsoft .NET Runtime version 5.x (or higher) from https://dotnet.microsoft.com/en-us/download/dotnet/
 * Get the LTS version of Node.js here https://nodejs.org/en/
