@@ -29,3 +29,5 @@ Among some keys that may have in this file, one of them is the most important:
 ```
 
 Enter here the NPM installation path generated on your system
+
+* if you are using Linux, change the paths to a standard compatible with your OS. The CLI is cross-platform thanks to the .NET Core Runtime.
